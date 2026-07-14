@@ -1,6 +1,6 @@
 # Kiryu Type
 
-I really like the Yakuza series and I Kazuma Kiryu looks funny when he typing, so I made this just for fun.
+I really like the Yakuza series and Kazuma Kiryu looks funny when he typing, so I made this just for fun.
 
 This application acts as a desktop pet that reacts in real-time to your keyboard inputs, bringing the legendary Dragon of Dojima to your screen.
 
